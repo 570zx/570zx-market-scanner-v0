@@ -1,13 +1,13 @@
 # Weak-close ETF strategy: forward paper test
 
-**Paper only: no orders are placed and no broker account is touched.** Go-live 2026-10-21; last update 2026-12-22 (44 sessions so far). Costs assumed: 1 cent per share each way. Rules are frozen; do not change them while this runs.
+**Paper only: no orders are placed and no broker account is touched.** Go-live 2026-10-21; last update 2026-12-23 (45 sessions so far). Costs assumed: 1 cent per share each way. Rules are frozen; do not change them while this runs.
 
 ## Account A: IBS ≤ 0.1, above 200-day average, hold 5 sessions
 
-No new signals on 2026-12-22.
+No new signals on 2026-12-23.
 
 
-Equity since go-live: -2.99% (hold SPY: -5.27%). Max drawdown 4.93%. Closed trades 13, win rate 30.77%, average -1.15%, longest losing streak 5. Progress to the 100-trade review: 13/100.
+Equity since go-live: -2.99% (hold SPY: -4.46%). Max drawdown 4.93%. Closed trades 13, win rate 30.77%, average -1.15%, longest losing streak 5. Progress to the 100-trade review: 13/100.
 
 | Closed trade | Entered | Exited | Return | Exit reason |
 |---|---|---|---:|---|
@@ -27,14 +27,14 @@ Equity since go-live: -2.99% (hold SPY: -5.27%). Max drawdown 4.93%. Closed trad
 
 ## Account B: IBS ≤ 0.1, no trend filter, sell on strength (max 5 sessions)
 
-No new signals on 2026-12-22.
+No new signals on 2026-12-23.
 
 
-Equity since go-live: -2.12% (hold SPY: -5.27%). Max drawdown 6.55%. Closed trades 33, win rate 63.64%, average -0.28%, longest losing streak 4. Progress to the 100-trade review: 33/100.
+Equity since go-live: -2.13% (hold SPY: -4.46%). Max drawdown 6.55%. Closed trades 33, win rate 63.64%, average -0.28%, longest losing streak 4. Progress to the 100-trade review: 33/100.
 
 | Open position | Entered | Entry | Last | P&L | Sessions held |
 |---|---|---:|---:|---:|---:|
-| TLT | 2026-12-17 | $80.63 | $79.89 | -0.92% | 3 |
+| TLT | 2026-12-17 | $80.63 | $79.86 | -0.95% | 4 |
 
 | Closed trade | Entered | Exited | Return | Exit reason |
 |---|---|---|---:|---|
