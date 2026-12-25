@@ -1,13 +1,13 @@
 # Weak-close ETF strategy: forward paper test
 
-**Paper only: no orders are placed and no broker account is touched.** Go-live 2026-10-21; last update 2026-12-23 (45 sessions so far). Costs assumed: 1 cent per share each way. Rules are frozen; do not change them while this runs.
+**Paper only: no orders are placed and no broker account is touched.** Go-live 2026-10-21; last update 2026-12-24 (46 sessions so far). Costs assumed: 1 cent per share each way. Rules are frozen; do not change them while this runs.
 
 ## Account A: IBS ≤ 0.1, above 200-day average, hold 5 sessions
 
-No new signals on 2026-12-23.
+No new signals on 2026-12-24.
 
 
-Equity since go-live: -2.99% (hold SPY: -4.46%). Max drawdown 4.93%. Closed trades 13, win rate 30.77%, average -1.15%, longest losing streak 5. Progress to the 100-trade review: 13/100.
+Equity since go-live: -2.99% (hold SPY: -3.76%). Max drawdown 4.93%. Closed trades 13, win rate 30.77%, average -1.15%, longest losing streak 5. Progress to the 100-trade review: 13/100.
 
 | Closed trade | Entered | Exited | Return | Exit reason |
 |---|---|---|---:|---|
@@ -27,17 +27,14 @@ Equity since go-live: -2.99% (hold SPY: -4.46%). Max drawdown 4.93%. Closed trad
 
 ## Account B: IBS ≤ 0.1, no trend filter, sell on strength (max 5 sessions)
 
-No new signals on 2026-12-23.
+No new signals on 2026-12-24.
+Exits on 2026-12-24: TLT -1.10% (time).
 
-
-Equity since go-live: -2.13% (hold SPY: -4.46%). Max drawdown 6.55%. Closed trades 33, win rate 63.64%, average -0.28%, longest losing streak 4. Progress to the 100-trade review: 33/100.
-
-| Open position | Entered | Entry | Last | P&L | Sessions held |
-|---|---|---:|---:|---:|---:|
-| TLT | 2026-12-17 | $80.63 | $79.86 | -0.95% | 4 |
+Equity since go-live: -2.15% (hold SPY: -3.76%). Max drawdown 6.55%. Closed trades 34, win rate 61.76%, average -0.31%, longest losing streak 4. Progress to the 100-trade review: 34/100.
 
 | Closed trade | Entered | Exited | Return | Exit reason |
 |---|---|---|---:|---|
+| TLT | 2026-12-17 | 2026-12-24 | -1.10% | time |
 | XLF | 2026-12-14 | 2026-12-17 | 0.76% | strength |
 | SPY | 2026-12-10 | 2026-12-17 | 1.89% | time |
 | DIA | 2026-12-10 | 2026-12-17 | -0.51% | time |
@@ -52,7 +49,6 @@ Equity since go-live: -2.13% (hold SPY: -4.46%). Max drawdown 6.55%. Closed trad
 | GLD | 2026-11-23 | 2026-11-27 | 0.62% | strength |
 | TLT | 2026-11-24 | 2026-11-25 | 0.85% | strength |
 | XLE | 2026-11-18 | 2026-11-25 | -0.54% | time |
-| XLK | 2026-11-19 | 2026-11-23 | 0.48% | strength |
 
 ## What the backtests led us to expect
 - Walk-forward 2019–2026: win rate about 60%, about 64% of months positive, longest losing streak about 12 trades, worst month about −8%, max drawdown near 20%.
