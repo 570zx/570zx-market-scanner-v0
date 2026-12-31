@@ -1,13 +1,13 @@
 # Weak-close ETF strategy: forward paper test
 
-**Paper only: no orders are placed and no broker account is touched.** Go-live 2026-10-21; last update 2026-12-29 (48 sessions so far). Costs assumed: 1 cent per share each way. Rules are frozen; do not change them while this runs.
+**Paper only: no orders are placed and no broker account is touched.** Go-live 2026-10-21; last update 2026-12-30 (49 sessions so far). Costs assumed: 1 cent per share each way. Rules are frozen; do not change them while this runs.
 
 ## Account A: IBS ≤ 0.1, above 200-day average, hold 5 sessions
 
-No new signals on 2026-12-29.
+No new signals on 2026-12-30.
 
 
-Equity since go-live: -2.99% (hold SPY: -4.25%). Max drawdown 4.93%. Closed trades 13, win rate 30.77%, average -1.15%, longest losing streak 5. Progress to the 100-trade review: 13/100.
+Equity since go-live: -2.99% (hold SPY: -4.97%). Max drawdown 4.93%. Closed trades 13, win rate 30.77%, average -1.15%, longest losing streak 5. Progress to the 100-trade review: 13/100.
 
 | Closed trade | Entered | Exited | Return | Exit reason |
 |---|---|---|---:|---|
@@ -27,14 +27,14 @@ Equity since go-live: -2.99% (hold SPY: -4.25%). Max drawdown 4.93%. Closed trad
 
 ## Account B: IBS ≤ 0.1, no trend filter, sell on strength (max 5 sessions)
 
-Signals logged 2026-12-29: **GLD** (IBS 0.086, paper buy at $324.35).
+No new signals on 2026-12-30.
 
 
-Equity since go-live: -2.15% (hold SPY: -4.25%). Max drawdown 6.55%. Closed trades 34, win rate 61.76%, average -0.31%, longest losing streak 4. Progress to the 100-trade review: 34/100.
+Equity since go-live: -2.28% (hold SPY: -4.97%). Max drawdown 6.55%. Closed trades 34, win rate 61.76%, average -0.31%, longest losing streak 4. Progress to the 100-trade review: 34/100.
 
 | Open position | Entered | Entry | Last | P&L | Sessions held |
 |---|---|---:|---:|---:|---:|
-| GLD | 2026-12-29 | $324.35 | $324.35 | 0.00% | 0 |
+| GLD | 2026-12-29 | $324.35 | $322.31 | -0.63% | 1 |
 
 | Closed trade | Entered | Exited | Return | Exit reason |
 |---|---|---|---:|---|
